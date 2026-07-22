@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Books Explorer</string>
+    <string name="tab_list">الكتب</string>
+    <string name="tab_details">التفاصيل</string>
+    <string name="search_hint">ابحث عن كتاب...</string>
+    <string name="search_button">بحث</string>
+    <string name="empty_results">لا توجد نتائج</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="no_book_selected">لم يتم اختيار كتاب</string>
+    <string name="no_book_selected_body">اختر كتاباً من قائمة الكتب لرؤية التفاصيل</string>
+    <string name="open_library_btn">عرض على Open Library</string>
+    <string name="notif_channel_name">تحديثات الكتب</string>
+    <string name="notif_success_title">✓ تم التحميل</string>
+    <string name="notif_error_title">✗ خطأ في التحميل</string>
+    <string name="sort_menu_title">ترتيب</string>
+    <string name="sort_relevance">الأكثر صلة</string>
+    <string name="sort_newest">الأحدث</string>
+    <string name="publish_year">سنة النشر</string>
+    <string name="publisher">دار النشر</string>
+    <string name="pages">عدد الصفحات</string>
+    <string name="language">اللغة</string>
+</resources>
